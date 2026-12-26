@@ -3,14 +3,24 @@
   "version": "1.0.0",
   "description": "Production-grade Playwright + TypeScript automation framework for the Toolshop application",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+      "test" : "playwright test",
+      "test:headed" : "playwright test --headed",
+      "test:ui" : "playwright test --ui",
+      "test:debug": "playwright test --debug",
+      "report" : "playwright show-report",
+      "typecheck" : "tsc --noemit",
+      "codegen" : "playwright codegen https://practicesoftwaretesting.com"
+  },
   "private": true,
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "playwright": "^1.66.1"
+    "allure-playwright": "^3.16.0",
+    "playwright": "^1.66.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

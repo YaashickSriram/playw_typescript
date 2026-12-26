@@ -1,0 +1,15 @@
+Suites for UI, API -
+Regression, Smoke, E2E, Unit tests
+
+Configs - Multiple Environment handles which should run in CLI and CI (Jenkins)
+
+Utilities :
+BrowsersUtils -
+LoggerUtils - Using Winston
+RetryUtils - 
+WaiterUtils -
+CommonUtils -
+
+Coverage of DB tests
+
+Docker with CI and CD integration and Deployment
